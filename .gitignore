@@ -6,6 +6,18 @@ __pycache__/
 # C extensions
 *.so
 
+# Advent of Code puzzle inputs
+inputs/
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+
+# Editor settings
+.vscode/
+.idea/
+
 # Distribution / packaging
 .Python
 build/

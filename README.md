@@ -1,1 +1,25 @@
-# AdventOfCode
+# 🎄 Advent of Code
+
+My solutions to [Advent of Code](https://adventofcode.com/) 
+
+One puzzle a day, as many ways to solve it as I can think of.
+
+## 2026 - Python
+
+| Day | Puzzle | Part 1 | Part 2 | Solution |
+| --- | --- | --- | --- | --- |
+| 01 | [Dusty Shed](https://adventofcode.com/2026/day/1) | ⭐ | ⭐ | [Python](2026/day01.py) |
+
+## Running the solutions
+
+1. Create an `inputs/` folder in the repo root.
+2. Save your puzzle input as `inputs/day01.txt` (one file per day, named like the script).
+3. Run from the repo root:
+
+```bash
+python 2026/day01.py
+```
+
+## License
+
+[MIT](LICENSE)
