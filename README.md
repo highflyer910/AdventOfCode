@@ -9,6 +9,7 @@ One puzzle a day, as many ways to solve it as I can think of.
 | Day | Puzzle | Part 1 | Part 2 | Solution |
 | --- | --- | --- | --- | --- |
 | 01 | [Dusty Shed](https://adventofcode.com/2026/day/1) | ⭐ | ⭐ | [Python](2026/day01.py) |
+| 02 | [Fulminating Farmland](https://adventofcode.com/2026/day/2) | ⭐ | ⭐ | [Python](2026/day02.py) |
 
 ## Running the solutions
 
