@@ -11,6 +11,7 @@ One puzzle a day, as many ways to solve it as I can think of.
 | 01 | [Dusty Shed](https://adventofcode.com/2026/day/1) | ⭐ | ⭐ | [Python](2026/day01.py) |
 | 02 | [Fulminating Farmland](https://adventofcode.com/2026/day/2) | ⭐ | ⭐ | [Python](2026/day02.py) |
 | 03 | [Foggy Forest](https://adventofcode.com/2026/day/3) | ⭐ | ⭐ | [Python](2026/day03.py) |
+| 04 | [Perilous Pier](https://adventofcode.com/2026/day/4) | ⭐ | ⭐ | [Python](2026/day04.py) |
 
 ## Running the solutions
 
