@@ -15,6 +15,7 @@ One puzzle a day, as many ways to solve it as I can think of.
 | 05 | [Rhythmic Factory](https://adventofcode.com/2026/day/5) | ⭐ | ⭐ | [Python](2026/day05.py) |
 | 06 | [Obscured Airfield](https://adventofcode.com/2026/day/6) | ⭐ | ⭐ | [Python](2026/day06.py) |
 | 07 | [Lava Flows](https://adventofcode.com/2026/day/7) | ⭐ | ⭐ | [Python](2026/day07.py) |
+| 08 | [Word Pass](https://adventofcode.com/2026/day/8) | ⭐ | ⭐ | [Python](2026/day08.py) |
 
 ## Running the solutions
 
