@@ -17,6 +17,8 @@ One puzzle a day, as many ways to solve it as I can think of.
 | 07 | [Lava Flows](https://adventofcode.com/2026/day/7) | ⭐ | ⭐ | [Python](2026/day07.py) |
 | 08 | [Word Pass](https://adventofcode.com/2026/day/8) | ⭐ | ⭐ | [Python](2026/day08.py) |
 | 09 | [Peaceful Parlor](https://adventofcode.com/2026/day/9) | ⭐ | ⭐ | [Python](2026/day09.py) |
+| 10 | [Icy Expanse](https://adventofcode.com/2026/day/10) | ⭐ | ⭐ | [Python](2026/day10.py) |
+| 11 | [Sprawling Warehouse](https://adventofcode.com/2026/day/11) | ⭐ | ⭐ | [Python](2026/day11.py) |
 
 ## Running the solutions
 
