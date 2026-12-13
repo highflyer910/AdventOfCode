@@ -210,7 +210,8 @@ def part2(board):
 
 
 if __name__ == "__main__":
-    board = Path("inputs/day09.txt").read_text().splitlines()
+    script = Path(__file__)
+    board = (script.parent.parent / "inputs" / f"{script.stem}.txt").read_text().splitlines()
 
     print("Part 1:", part1(board))
     print("Part 2:", part2(board))
