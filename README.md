@@ -2,9 +2,11 @@
 
 My solutions to [Advent of Code](https://adventofcode.com/) 
 
-One puzzle a day, as many ways to solve it as I can think of.
+12 days, 12 puzzles, all solved in Python.
 
-## 2026 - Python
+![AoC 2026](assets/aoc2026.gif)
+
+## 2026
 
 | Day | Puzzle | Part 1 | Part 2 | Solution |
 | --- | --- | --- | --- | --- |
