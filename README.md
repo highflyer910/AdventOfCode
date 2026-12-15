@@ -19,6 +19,7 @@ One puzzle a day, as many ways to solve it as I can think of.
 | 09 | [Peaceful Parlor](https://adventofcode.com/2026/day/9) | ⭐ | ⭐ | [Python](2026/day09.py) |
 | 10 | [Icy Expanse](https://adventofcode.com/2026/day/10) | ⭐ | ⭐ | [Python](2026/day10.py) |
 | 11 | [Sprawling Warehouse](https://adventofcode.com/2026/day/11) | ⭐ | ⭐ | [Python](2026/day11.py) |
+| 12 | [Unfathomable Workshop](https://adventofcode.com/2026/day/12) | ⭐ | ⭐ | [Python](2026/day12.py) |
 
 ## Running the solutions
 
